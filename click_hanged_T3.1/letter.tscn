@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://dyndv4o6lh0xs"]
+
+[ext_resource type="Script" uid="uid://cya5q2kxqef25" path="res://letter.gd" id="1_letter"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_letter"]
+radius = 40.0
+
+[node name="Letter" type="RigidBody2D" unique_id=562870593]
+collision_mask = 0
+input_pickable = true
+script = ExtResource("1_letter")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=668492644]
+shape = SubResource("CircleShape2D_letter")
+
+[node name="Label" type="Label" parent="." unique_id=777547373]
+offset_left = -40.0
+offset_top = -40.0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_font_sizes/font_size = 56
+text = "A"
+horizontal_alignment = 1
+vertical_alignment = 1
